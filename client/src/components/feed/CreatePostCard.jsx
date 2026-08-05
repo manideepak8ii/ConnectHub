@@ -47,13 +47,13 @@ function CreatePostCard({ onCreatePost }) {
           <textarea
             value={content}
             onChange={(event) => setContent(event.target.value)}
-            placeholder="What is happening in your hub?"
+            placeholder="Share an update..."
             rows={3}
-            className="focus-ring min-h-24 flex-1 resize-none rounded-2xl border border-white/10 bg-white/6 px-4 py-3 text-[0.95rem] leading-6 text-slate-100 outline-none placeholder:text-slate-500 transition focus:border-cyan-200/40 focus:bg-white/10"
+            className="focus-ring min-h-24 flex-1 resize-none rounded-2xl border border-slate-500/30 bg-slate-900/50 px-4 py-3 text-[0.95rem] leading-6 text-slate-100 outline-none placeholder:text-slate-500 transition focus:border-slate-300/45 focus:bg-slate-900/70"
           />
         </div>
 
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-slate-700/35 pt-4">
           <div className="flex items-center gap-2">
             <IconButton icon={Image} label="Add image" />
             <IconButton icon={Video} label="Add video" />

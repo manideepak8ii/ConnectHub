@@ -7,7 +7,7 @@ import Button from "../ui/Button.jsx";
 
 function Sidebar() {
   return (
-    <aside className="sticky top-0 hidden h-screen w-72 shrink-0 border-r border-white/10 px-4 py-6 lg:block">
+    <aside className="sticky top-0 hidden h-screen w-72 shrink-0 border-r border-slate-700/25 px-4 py-6 lg:block">
       <div className="flex h-full flex-col">
         <BrandLogo />
 
@@ -24,7 +24,7 @@ function Sidebar() {
                     "group relative flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-semibold transition",
                     isActive
                       ? "text-white"
-                      : "text-slate-400 hover:bg-white/6 hover:text-white",
+                      : "text-slate-400 hover:bg-slate-900/45 hover:text-white",
                   ].join(" ")
                 }
               >
@@ -33,11 +33,11 @@ function Sidebar() {
                     {isActive ? (
                       <motion.span
                         layoutId="active-sidebar-link"
-                        className="absolute inset-0 rounded-2xl border border-cyan-200/30 bg-cyan-300/12"
+                        className="absolute inset-0 rounded-2xl border border-indigo-300/35 bg-indigo-300/12"
                         transition={{ duration: 0.25 }}
                       />
                     ) : null}
-                    <span className="relative grid h-9 w-9 place-items-center rounded-xl bg-white/6">
+                    <span className="relative grid h-9 w-9 place-items-center rounded-xl bg-slate-900/50">
                       <Icon className="h-4.5 w-4.5" aria-hidden="true" />
                     </span>
                     <span className="relative">{item.label}</span>
@@ -48,9 +48,9 @@ function Sidebar() {
           })}
         </nav>
 
-        <div className="mt-auto rounded-3xl border border-white/10 bg-white/6 p-4 shadow-2xl shadow-black/20">
-          <p className="text-sm font-semibold text-white">Launch your next thought</p>
-          <p className="mt-1 text-sm text-slate-400">Drafts sync instantly across every device.</p>
+        <div className="mt-auto rounded-3xl border border-slate-600/25 bg-slate-900/45 p-4 shadow-2xl shadow-black/20">
+          <p className="text-sm font-semibold text-white">Quick draft</p>
+          <p className="mt-1 text-sm text-slate-400">Write now and publish when you're ready.</p>
           <Button className="mt-4 w-full" icon={PenLine}>Create Post</Button>
         </div>
       </div>

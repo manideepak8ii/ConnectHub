@@ -4,8 +4,8 @@ function SearchInput({ placeholder = "Search ConnectHub", className = "" }) {
   return (
     <label
       className={[
-        "focus-within:border-cyan-200/40 focus-within:bg-white/10",
-        "flex h-11 items-center gap-3 rounded-2xl border border-white/10 bg-white/6 px-4",
+        "focus-within:border-slate-300/45 focus-within:bg-slate-900/70",
+        "flex h-11 items-center gap-3 rounded-2xl border border-slate-500/30 bg-slate-900/50 px-4",
         "text-sm text-slate-400 transition",
         className,
       ].join(" ")}

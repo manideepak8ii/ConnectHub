@@ -24,7 +24,7 @@ function RightSidebar() {
   const { trendingTopics, suggestedUsers, recentActivity } = emptyCollections;
 
   return (
-    <aside className="sticky top-0 hidden h-screen w-84 shrink-0 overflow-y-auto border-l border-white/10 px-4 py-6 xl:block">
+    <aside className="sticky top-0 hidden h-screen w-84 shrink-0 overflow-y-auto border-l border-slate-700/25 px-4 py-6 xl:block">
       <TrendingPanel topics={trendingTopics} className="" />
 
       <GlassCard className="mt-4 p-4">
@@ -66,7 +66,7 @@ function RightSidebar() {
         ) : (
           <div className="space-y-3">
             {recentActivity.map((activity) => (
-              <div key={activity.id} className="rounded-2xl bg-white/6 p-3 text-sm leading-6 text-slate-300">
+              <div key={activity.id} className="rounded-2xl bg-slate-900/50 p-3 text-sm leading-6 text-slate-300">
                 {activity.label}
               </div>
             ))}
@@ -76,14 +76,14 @@ function RightSidebar() {
 
       <GlassCard className="mt-4 p-4">
         <SectionHeader title="System status" eyebrow="Ready" />
-        <div className="rounded-2xl border border-emerald-300/20 bg-emerald-300/8 p-4">
+        <div className="rounded-2xl border border-indigo-300/25 bg-indigo-300/10 p-4">
           <div className="flex items-center gap-3">
-            <span className="grid h-9 w-9 place-items-center rounded-xl bg-emerald-300/14 text-emerald-100">
+            <span className="grid h-9 w-9 place-items-center rounded-xl bg-indigo-300/20 text-indigo-100">
               <Flame className="h-4 w-4" aria-hidden="true" />
             </span>
             <div>
-              <p className="font-semibold text-white">Frontend ready</p>
-              <p className="text-sm text-slate-400">Waiting for live API data.</p>
+              <p className="font-semibold text-white">Client stable</p>
+              <p className="text-sm text-slate-400">Connected UI. Live data can be added anytime.</p>
             </div>
           </div>
         </div>

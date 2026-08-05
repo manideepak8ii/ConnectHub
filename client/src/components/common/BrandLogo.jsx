@@ -1,19 +1,18 @@
 import { motion } from "framer-motion";
-import { Sparkles } from "lucide-react";
 import { Link } from "react-router-dom";
 
 function BrandLogo({ compact = false }) {
   return (
     <Link to="/" className="flex items-center gap-3" aria-label="ConnectHub home">
       <motion.span
-        animate={{ rotate: [0, -8, 0, 8, 0] }}
-        transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-        className="grid h-10 w-10 place-items-center rounded-2xl bg-gradient-to-br from-cyan-300 via-emerald-300 to-rose-300 text-slate-950 shadow-lg shadow-cyan-500/20"
+        whileHover={{ y: -1 }}
+        transition={{ duration: 0.2, ease: "easeOut" }}
+        className="grid h-10 w-10 place-items-center rounded-2xl border border-slate-400/35 bg-slate-900/75 text-sm font-extrabold tracking-tight text-slate-100 shadow-lg shadow-slate-950/45"
       >
-        <Sparkles className="h-5 w-5" aria-hidden="true" />
+        CH
       </motion.span>
       {!compact ? (
-        <span className="text-lg font-extrabold tracking-normal text-white">
+        <span className="text-lg font-bold tracking-tight text-white">
           Connect<span className="text-gradient">Hub</span>
         </span>
       ) : null}

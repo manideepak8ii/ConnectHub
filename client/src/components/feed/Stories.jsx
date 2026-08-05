@@ -35,9 +35,9 @@ function Stories({ stories = [], isLoading = false }) {
         <div className="flex gap-4 overflow-x-auto pb-1">
           <button
             type="button"
-            className="focus-ring flex min-w-20 flex-col items-center gap-2 rounded-2xl p-2 text-sm text-slate-300 transition hover:bg-white/6"
+            className="focus-ring flex min-w-20 flex-col items-center gap-2 rounded-2xl p-2 text-sm text-slate-300 transition hover:bg-slate-800/45"
           >
-            <span className="grid h-16 w-16 place-items-center rounded-full border border-dashed border-cyan-200/50 bg-cyan-300/10 text-cyan-100">
+            <span className="grid h-16 w-16 place-items-center rounded-full border border-dashed border-indigo-300/45 bg-indigo-300/14 text-indigo-100">
               <Plus className="h-5 w-5" aria-hidden="true" />
             </span>
             <span className="font-semibold">Create</span>
@@ -50,7 +50,7 @@ function Stories({ stories = [], isLoading = false }) {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: index * 0.04 }}
               type="button"
-              className="focus-ring flex min-w-20 flex-col items-center gap-2 rounded-2xl p-2 text-sm transition hover:bg-white/6"
+              className="focus-ring flex min-w-20 flex-col items-center gap-2 rounded-2xl p-2 text-sm transition hover:bg-slate-800/45"
             >
               <span className={`rounded-full bg-gradient-to-br p-0.5 ${story.accent}`}>
                 <Avatar src={story.avatar} name={story.name} size="lg" />

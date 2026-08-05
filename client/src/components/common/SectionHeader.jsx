@@ -3,7 +3,7 @@ function SectionHeader({ eyebrow, title, action }) {
     <div className="mb-4 flex items-end justify-between gap-4">
       <div>
         {eyebrow ? (
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-cyan-200/80">
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">
             {eyebrow}
           </p>
         ) : null}

@@ -18,13 +18,13 @@ function NotFound() {
           <div className="mx-auto mb-8 flex justify-center">
             <BrandLogo />
           </div>
-          <span className="mx-auto grid h-16 w-16 place-items-center rounded-3xl bg-cyan-300/12 text-cyan-100">
+          <span className="mx-auto grid h-16 w-16 place-items-center rounded-3xl bg-indigo-300/16 text-indigo-100">
             <Compass className="h-7 w-7" aria-hidden="true" />
           </span>
-          <p className="mt-6 text-sm font-bold uppercase tracking-[0.22em] text-cyan-200/80">404</p>
-          <h1 className="mt-2 text-3xl font-extrabold text-white">This hub is off the map</h1>
+          <p className="mt-6 text-sm font-semibold uppercase tracking-[0.16em] text-slate-400">404</p>
+          <h1 className="mt-2 text-3xl font-extrabold text-white">Page not found</h1>
           <p className="mt-3 text-sm leading-6 text-slate-400">
-            The page you are looking for does not exist or has moved into a different space.
+            The page may have moved or is no longer available.
           </p>
           <Link to="/" className="mt-7 inline-flex">
             <Button icon={ArrowLeft}>Back to Home</Button>

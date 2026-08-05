@@ -13,7 +13,7 @@ function Avatar({ src, name, size = "md", ring = false }) {
       className={[
         "relative shrink-0 overflow-hidden rounded-full bg-slate-800 text-slate-100",
         "grid place-items-center border border-white/10",
-        ring ? "p-0.5 bg-gradient-to-br from-cyan-300 via-emerald-300 to-rose-300" : "",
+        ring ? "p-0.5 bg-gradient-to-br from-indigo-300 via-blue-300 to-slate-200" : "",
         sizes[size],
       ].join(" ")}
       aria-label={name}

@@ -19,7 +19,7 @@ function Messages() {
     <PageTransition className="mx-auto grid max-w-6xl gap-5 lg:grid-cols-[20rem_1fr]">
       <GlassCard className="min-h-[36rem] p-4 sm:p-5">
         <div className="mb-4">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-200/80">Messages</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">Messages</p>
           <h1 className="mt-1 text-2xl font-extrabold text-white">Inbox</h1>
         </div>
         <SearchInput placeholder="Search conversations" />
@@ -37,16 +37,16 @@ function Messages() {
               title="Inbox is empty"
               description="Messages from real conversations will appear here."
               compact
-              className="border-0 bg-white/4 shadow-none"
+              className="border-0 bg-slate-900/45 shadow-none"
             />
           ) : null}
         </div>
       </GlassCard>
 
       <GlassCard className="flex min-h-[36rem] flex-col overflow-hidden">
-        <div className="border-b border-white/10 p-5">
+        <div className="border-b border-slate-700/35 p-5">
           <div className="flex items-center gap-3">
-            <span className="grid h-11 w-11 place-items-center rounded-2xl bg-cyan-300/12 text-cyan-100">
+            <span className="grid h-11 w-11 place-items-center rounded-2xl bg-indigo-300/16 text-indigo-100">
               <MessageCircle className="h-5 w-5" aria-hidden="true" />
             </span>
             <div>
@@ -73,12 +73,12 @@ function Messages() {
           )}
         </div>
 
-        <form className="flex items-center gap-3 border-t border-white/10 p-4">
+        <form className="flex items-center gap-3 border-t border-slate-700/35 p-4">
           <input
             type="text"
             disabled
             placeholder="Connect messaging to reply"
-            className="h-12 flex-1 rounded-2xl border border-white/10 bg-white/5 px-4 text-sm text-slate-400 outline-none placeholder:text-slate-500"
+            className="h-12 flex-1 rounded-2xl border border-slate-500/30 bg-slate-900/50 px-4 text-sm text-slate-400 outline-none placeholder:text-slate-500"
           />
           <Button type="submit" icon={Send} disabled>
             Send

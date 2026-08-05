@@ -9,7 +9,7 @@ function FloatingActionButton() {
       type="button"
       aria-label="Create post"
       title="Create post"
-      className="focus-ring fixed bottom-24 right-5 z-30 grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-cyan-300 via-emerald-300 to-rose-300 text-slate-950 shadow-2xl shadow-cyan-500/25 lg:bottom-8 lg:right-8"
+      className="focus-ring fixed bottom-24 right-5 z-30 grid h-14 w-14 place-items-center rounded-2xl border border-indigo-300/40 bg-indigo-300 text-slate-950 shadow-2xl shadow-indigo-950/35 lg:bottom-8 lg:right-8"
     >
       <PenLine className="h-5 w-5" aria-hidden="true" />
     </motion.button>

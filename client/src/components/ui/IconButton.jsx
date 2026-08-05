@@ -10,8 +10,8 @@ function IconButton({ icon: Icon, label, className = "", active = false, ...prop
       className={[
         "focus-ring grid h-10 w-10 place-items-center rounded-xl border transition",
         active
-          ? "border-cyan-300/40 bg-cyan-300/15 text-cyan-100"
-          : "border-white/10 bg-white/6 text-slate-300 hover:bg-white/10 hover:text-white",
+          ? "border-indigo-300/45 bg-indigo-300/18 text-indigo-100"
+          : "border-slate-500/30 bg-slate-900/45 text-slate-300 hover:border-slate-300/40 hover:bg-slate-800/55 hover:text-white",
         className,
       ].join(" ")}
       {...props}

@@ -10,7 +10,7 @@ function GlassCard({ children, className = "", hover = false, as = "div" }) {
     : {};
 
   return (
-    <Component className={["glass-surface rounded-2xl", className].join(" ")} {...motionProps}>
+    <Component className={["glass-surface rounded-3xl", className].join(" ")} {...motionProps}>
       {children}
     </Component>
   );

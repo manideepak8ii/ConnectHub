@@ -8,7 +8,7 @@
   --color-panel: rgba(15, 23, 42, 0.72);
   --color-panel-soft: rgba(30, 41, 59, 0.48);
   --color-line: rgba(148, 163, 184, 0.18);
-  --shadow-glow: 0 24px 80px rgba(20, 184, 166, 0.16);
+  --shadow-glow: 0 24px 80px rgba(15, 23, 42, 0.24);
 }
 
 * {
@@ -17,7 +17,7 @@
 
 html {
   color-scheme: dark;
-  background: #030712;
+  background: #020617;
 }
 
 body {
@@ -27,53 +27,40 @@ body {
   font-family: var(--font-sans);
   color: #f8fafc;
   background:
-    radial-gradient(circle at top left, rgba(20, 184, 166, 0.2), transparent 32rem),
-    radial-gradient(circle at top right, rgba(244, 63, 94, 0.16), transparent 28rem),
-    linear-gradient(135deg, #020617 0%, #09090b 45%, #111827 100%);
-}
-
-button,
-input,
-textarea {
-  font: inherit;
-}
-
-button {
-  cursor: pointer;
-}
-
-button:disabled {
-  cursor: not-allowed;
-}
-
-::selection {
-  color: #020617;
-  background: #67e8f9;
+    radial-gradient(circle at 8% 12%, rgba(99, 102, 241, 0.13), transparent 38rem),
+    radial-gradient(circle at 88% 90%, rgba(30, 64, 175, 0.11), transparent 38rem),
+    linear-gradient(180deg, #111827 0%, #020617 70%);
 }
 
 ::-webkit-scrollbar {
   width: 10px;
+  height: 10px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #020617;
+  background: rgba(15, 23, 42, 0.45);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(148, 163, 184, 0.32);
-  border-radius: 999px;
-  border: 3px solid #020617;
+  border-radius: 9999px;
+  border: 2px solid rgba(15, 23, 42, 0.45);
+  background: rgba(100, 116, 139, 0.55);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.75);
 }
 
 .glass-surface {
-  border: 1px solid rgba(148, 163, 184, 0.16);
-  background: linear-gradient(135deg, rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.48));
-  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.84), rgba(15, 23, 42, 0.66));
   backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  box-shadow: 0 12px 28px rgba(2, 6, 23, 0.38);
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, #67e8f9, #a7f3d0 42%, #fda4af);
+  background: linear-gradient(135deg, #c7d2fe, #93c5fd 50%, #a5b4fc);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -84,5 +71,5 @@ button:disabled {
 }
 
 .focus-ring:focus-visible {
-  box-shadow: 0 0 0 3px rgba(103, 232, 249, 0.28);
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.3);
 }

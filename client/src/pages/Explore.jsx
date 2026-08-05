@@ -13,9 +13,9 @@ import { usePageTitle } from "../hooks/usePageTitle.js";
 import { emptyCollections } from "../utils/appConfig.js";
 
 const discoverySurfaces = [
-  { label: "Search", icon: Search, detail: "Find posts, people, and topics once backend search is connected." },
-  { label: "Topics", icon: Hash, detail: "Track live conversations without hardcoded trend data." },
-  { label: "People", icon: UsersRound, detail: "Surface accounts from real follow and recommendation signals." },
+  { label: "Search", icon: Search, detail: "Find posts, people, and topics from live data." },
+  { label: "Topics", icon: Hash, detail: "Follow active conversations as they happen." },
+  { label: "People", icon: UsersRound, detail: "Discover relevant accounts and communities." },
 ];
 
 function Explore() {
@@ -27,13 +27,13 @@ function Explore() {
     <PageTransition className="mx-auto max-w-5xl space-y-6">
       <div className="grid gap-5 lg:grid-cols-[1fr_18rem]">
         <GlassCard className="relative overflow-hidden p-6 sm:p-8">
-          <div className="absolute right-0 top-0 h-32 w-32 rounded-full bg-cyan-300/16 blur-3xl" />
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-200/80">Explore</p>
+          <div className="absolute right-0 top-0 h-32 w-32 rounded-full bg-indigo-300/18 blur-3xl" />
+          <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">Explore</p>
           <h1 className="mt-3 max-w-2xl text-3xl font-extrabold text-white sm:text-5xl">
-            Discover what matters when real signal arrives.
+            Explore what your network is talking about.
           </h1>
           <p className="mt-4 max-w-2xl text-sm leading-6 text-slate-400">
-            Explore is ready for live search, topic ranking, and people discovery without showing fabricated activity.
+            Search, trends, and people recommendations show up here as live activity grows.
           </p>
           <SearchInput className="mt-6 h-13" placeholder="Search ConnectHub" />
         </GlassCard>
@@ -51,7 +51,7 @@ function Explore() {
               title="No pulse yet"
               description="Live network metrics will appear here."
               compact
-              className="border-0 bg-white/4 shadow-none"
+              className="border-0 bg-slate-900/45 shadow-none"
             />
           )}
         </GlassCard>
@@ -69,9 +69,9 @@ function Explore() {
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: index * 0.05 }}
-                className="glass-surface rounded-3xl p-5 transition hover:-translate-y-1 hover:border-cyan-200/30 hover:bg-white/8"
+                className="glass-surface rounded-3xl p-5 transition hover:-translate-y-1 hover:border-indigo-300/35 hover:bg-slate-900/75"
               >
-                <span className="grid h-12 w-12 place-items-center rounded-2xl bg-cyan-300/12 text-cyan-100">
+                <span className="grid h-12 w-12 place-items-center rounded-2xl bg-indigo-300/16 text-indigo-100">
                   <Icon className="h-5 w-5" aria-hidden="true" />
                 </span>
                 <h3 className="mt-4 font-bold text-white">{item.label}</h3>

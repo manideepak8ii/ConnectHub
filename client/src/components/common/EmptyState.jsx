@@ -20,15 +20,15 @@ function EmptyState({
         className,
       ].join(" ")}
     >
-      <div className="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-cyan-200/40 to-transparent" />
+      <div className="absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-slate-300/35 to-transparent" />
       {Icon ? (
         <motion.span
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.25 }}
           className={[
-            "mx-auto grid place-items-center rounded-2xl border border-white/10",
-            "bg-gradient-to-br from-cyan-300/16 via-white/8 to-rose-300/14 text-cyan-100",
+            "mx-auto grid place-items-center rounded-2xl border border-slate-500/30",
+            "bg-slate-900/55 text-slate-200",
             compact ? "h-11 w-11" : "h-14 w-14",
           ].join(" ")}
         >

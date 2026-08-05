@@ -12,8 +12,8 @@ function ProfileHeader({ postCount = 0 }) {
 
   return (
     <GlassCard className="overflow-hidden">
-      <div className="relative h-44 bg-[radial-gradient(circle_at_15%_20%,rgba(103,232,249,0.28),transparent_28rem),radial-gradient(circle_at_85%_10%,rgba(251,113,133,0.18),transparent_24rem),linear-gradient(135deg,rgba(15,23,42,0.9),rgba(2,6,23,0.95))] sm:h-56">
-        <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.055)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.055)_1px,transparent_1px)] bg-[size:36px_36px] opacity-40" />
+      <div className="relative h-44 bg-[radial-gradient(circle_at_15%_20%,rgba(129,140,248,0.3),transparent_28rem),radial-gradient(circle_at_85%_10%,rgba(59,130,246,0.2),transparent_24rem),linear-gradient(135deg,rgba(15,23,42,0.9),rgba(2,6,23,0.95))] sm:h-56">
+        <div className="absolute inset-0 bg-[linear-gradient(rgba(148,163,184,0.06)_1px,transparent_1px),linear-gradient(90deg,rgba(148,163,184,0.06)_1px,transparent_1px)] bg-[size:40px_40px] opacity-40" />
         <IconButton
           icon={Camera}
           label="Add cover photo"
@@ -35,9 +35,9 @@ function ProfileHeader({ postCount = 0 }) {
           </Button>
         </div>
 
-        <div className="mt-6 rounded-2xl border border-white/10 bg-white/6 p-4">
+        <div className="mt-6 rounded-2xl border border-slate-500/30 bg-slate-900/45 p-4">
           <div className="flex gap-3">
-            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-cyan-300/12 text-cyan-100">
+            <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-indigo-300/15 text-indigo-100">
               <UserRound className="h-5 w-5" aria-hidden="true" />
             </span>
             <div>

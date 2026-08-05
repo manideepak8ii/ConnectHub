@@ -2,12 +2,12 @@ import { motion } from "framer-motion";
 
 const variants = {
   primary:
-    "bg-cyan-300 text-slate-950 shadow-lg shadow-cyan-500/20 hover:bg-cyan-200",
+    "border border-indigo-300/35 bg-indigo-300 text-slate-950 shadow-lg shadow-indigo-950/30 hover:bg-indigo-200",
   secondary:
-    "border border-white/10 bg-white/8 text-slate-100 hover:border-cyan-200/40 hover:bg-white/12",
-  ghost: "text-slate-300 hover:bg-white/8 hover:text-white",
+    "border border-slate-500/30 bg-slate-900/45 text-slate-100 hover:border-slate-300/45 hover:bg-slate-800/55",
+  ghost: "text-slate-300 hover:bg-slate-800/55 hover:text-white",
   danger:
-    "border border-rose-400/30 bg-rose-500/10 text-rose-100 hover:bg-rose-500/18",
+    "border border-rose-300/35 bg-rose-400/12 text-rose-100 hover:bg-rose-400/20",
 };
 
 function Button({

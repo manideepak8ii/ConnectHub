@@ -9,7 +9,7 @@ function AuthInput({ icon: Icon, label, type = "text", placeholder }) {
   return (
     <label className="block">
       <span className="mb-2 block text-sm font-semibold text-slate-300">{label}</span>
-      <span className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/6 px-4 py-3 transition focus-within:border-cyan-200/40 focus-within:bg-white/10">
+      <span className="flex items-center gap-3 rounded-2xl border border-slate-500/30 bg-slate-900/50 px-4 py-3 transition focus-within:border-slate-300/45 focus-within:bg-slate-900/70">
         <Icon className="h-4 w-4 text-slate-500" aria-hidden="true" />
         <input
           type={type}
@@ -34,22 +34,22 @@ function AuthCard({ mode }) {
     >
       <GlassCard className="p-6 sm:p-8">
         <div className="text-center">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-cyan-200/80">
-            {isRegister ? "Start your hub" : "Welcome back"}
+          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-slate-400">
+            {isRegister ? "Get started" : "Welcome back"}
           </p>
           <h1 className="mt-3 text-3xl font-extrabold text-white">
             {isRegister ? "Create your account" : "Log in to ConnectHub"}
           </h1>
           <p className="mt-3 text-sm leading-6 text-slate-400">
             {isRegister
-              ? "Join the workspace where conversations, makers, and ideas move together."
-              : "Pick up your conversations, saved posts, and rooms exactly where you left them."}
+              ? "Set up your profile and start sharing with your team."
+              : "Continue where you left off."}
           </p>
         </div>
 
         <button
           type="button"
-          className="focus-ring mt-7 flex w-full items-center justify-center gap-3 rounded-2xl border border-white/10 bg-white px-4 py-3 text-sm font-bold text-slate-950 transition hover:bg-slate-100"
+          className="focus-ring mt-7 flex w-full items-center justify-center gap-3 rounded-2xl border border-slate-300/35 bg-white px-4 py-3 text-sm font-bold text-slate-950 transition hover:bg-slate-100"
         >
           <FcGoogle className="h-5 w-5" aria-hidden="true" />
           Continue with Google
@@ -70,11 +70,11 @@ function AuthCard({ mode }) {
 
           <div className="flex items-center justify-between gap-3 text-sm">
             <label className="flex items-center gap-2 text-slate-400">
-              <input type="checkbox" className="h-4 w-4 rounded border-white/20 bg-white/10 accent-cyan-300" />
+              <input type="checkbox" className="h-4 w-4 rounded border-white/20 bg-white/10 accent-indigo-300" />
               Remember me
             </label>
             {!isRegister ? (
-              <Link to="/register" className="font-semibold text-cyan-200 hover:text-cyan-100">
+              <Link to="/register" className="font-semibold text-indigo-200 hover:text-indigo-100">
                 Need access?
               </Link>
             ) : null}
@@ -89,7 +89,7 @@ function AuthCard({ mode }) {
           {isRegister ? "Already have an account?" : "New to ConnectHub?"}{" "}
           <Link
             to={isRegister ? "/login" : "/register"}
-            className="font-bold text-cyan-200 hover:text-cyan-100"
+            className="font-bold text-indigo-200 hover:text-indigo-100"
           >
             {isRegister ? "Log in" : "Create one"}
           </Link>

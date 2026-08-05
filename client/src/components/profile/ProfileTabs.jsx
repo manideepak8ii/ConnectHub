@@ -20,7 +20,7 @@ function ProfileTabs({ activeTab, onChange }) {
             {active ? (
               <motion.span
                 layoutId="profile-tab"
-                className="absolute inset-0 rounded-xl bg-cyan-300"
+                className="absolute inset-0 rounded-xl bg-indigo-300"
                 transition={{ duration: 0.22 }}
               />
             ) : null}

@@ -10,9 +10,9 @@ function MainLayout() {
     <div className="min-h-screen">
       <FloatingBlobs />
       <Navbar />
-      <div className="mx-auto flex max-w-[1480px]">
+      <div className="mx-auto flex max-w-[1440px]">
         <Sidebar />
-        <main className="min-w-0 flex-1 px-4 pb-28 pt-5 sm:px-6 lg:px-8 lg:pb-10">
+        <main className="min-w-0 flex-1 px-4 pb-28 pt-6 sm:px-6 lg:px-8 lg:pb-10 lg:pt-8">
           <Outlet />
         </main>
         <RightSidebar />

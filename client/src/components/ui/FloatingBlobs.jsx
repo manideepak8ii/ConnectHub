@@ -2,9 +2,9 @@ import { motion } from "framer-motion";
 
 function FloatingBlobs() {
   const blobs = [
-    "left-[-6rem] top-8 h-72 w-72 bg-cyan-400/18",
-    "right-[-4rem] top-24 h-80 w-80 bg-rose-400/16",
-    "bottom-[-9rem] left-1/3 h-96 w-96 bg-emerald-400/12",
+    "left-[-7rem] top-6 h-[24rem] w-[24rem] bg-indigo-500/14",
+    "right-[-5rem] top-20 h-[20rem] w-[20rem] bg-blue-500/10",
+    "bottom-[-10rem] left-1/3 h-[28rem] w-[28rem] bg-slate-500/10",
   ];
 
   return (
@@ -13,11 +13,11 @@ function FloatingBlobs() {
         <motion.div
           key={blob}
           animate={{
-            x: index % 2 === 0 ? [0, 24, -8, 0] : [0, -18, 18, 0],
-            y: index % 2 === 0 ? [0, -18, 16, 0] : [0, 22, -10, 0],
-            scale: [1, 1.08, 0.98, 1],
+            x: index % 2 === 0 ? [0, 14, -5, 0] : [0, -12, 10, 0],
+            y: index % 2 === 0 ? [0, -12, 8, 0] : [0, 10, -8, 0],
+            scale: [1, 1.04, 0.98, 1],
           }}
-          transition={{ duration: 12 + index * 2, repeat: Infinity, ease: "easeInOut" }}
+          transition={{ duration: 20 + index * 2, repeat: Infinity, ease: "easeInOut" }}
           className={`absolute rounded-full blur-3xl ${blob}`}
         />
       ))}
