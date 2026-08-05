@@ -1,39 +1,55 @@
-  import axios from "axios";
+import axios from "axios";
 
-  export const api = axios.create({
-    baseURL: import.meta.env.VITE_API_URL ?? "https://api.connecthub.local/v1",
-    headers: {
-      "Content-Type": "application/json",
-    },
-    timeout: 15000,
-  });
+const api = axios.create({
+  baseURL: import.meta.env.VITE_API_URL || "http://localhost:5000",
+  headers: {
+    "Content-Type": "application/json",
+  },
+  timeout: 15000,
+});
 
-  api.interceptors.request.use((config) => {
-    const token = window.localStorage.getItem("connecthub_token");
+// Attach JWT token to every request
+api.interceptors.request.use(
+  (config) => {
+    const token = localStorage.getItem("token");
 
     if (token) {
       config.headers.Authorization = `Bearer ${token}`;
     }
 
     return config;
-  });
+  },
+  (error) => Promise.reject(error)
+);
 
-  api.interceptors.response.use(
-    (response) => response,
-    (error) => {
-      const message =
-        error.response?.data?.message ??
-        error.message ??
-        "ConnectHub could not complete the request.";
+// Handle API errors
+api.interceptors.response.use(
+  (response) => response,
+  (error) => {
+    const message =
+      error.response?.data?.message ||
+      error.message ||
+      "Something went wrong.";
 
-      return Promise.reject(new Error(message));
-    },
-  );
+    return Promise.reject(new Error(message));
+  }
+);
 
-  export const socialApi = {
-    getFeed: () => api.get("/posts"),
-    getProfile: (handle) => api.get(`/profiles/${handle}`),
-    getMessages: () => api.get("/messages"),
-    createPost: (payload) => api.post("/posts", payload),
-    toggleLike: (postId) => api.post(`/posts/${postId}/likes`),
-  };
+// API helper functions
+export const socialApi = {
+  // Authentication
+  register: (data) => api.post("/auth/register", data),
+  login: (data) => api.post("/auth/login", data),
+  getCurrentUser: () => api.get("/auth/me"),
+
+  // Posts
+  getFeed: () => api.get("/posts"),
+  createPost: (data) => api.post("/posts", data),
+
+  // Future Features
+  getProfile: (username) => api.get(`/profiles/${username}`),
+  getMessages: () => api.get("/messages"),
+  toggleLike: (postId) => api.post(`/posts/${postId}/likes`),
+};
+
+export default api;

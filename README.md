@@ -1,19 +1,41 @@
 # ConnectHub
 
-ConnectHub is a full-stack social media platform built using the MERN stack.
+A full-stack social media application built with the MERN stack.
 
-## Vision
+## Features
 
-To create a modern social networking platform where users can share posts, connect with others, and communicate in real time.
+- User Authentication (JWT)
+- Register/Login
+- Create Posts
+- View Feed
+- MongoDB Database
+- REST APIs
 
-## Planned Features
+## Tech Stack
 
-- User Authentication
-- User Profiles
-- Posts
-- Likes
-- Comments
-- Follow System
-- Search Users
-- Real-time Chat
-- Notifications
+Frontend
+- React
+- Vite
+- Tailwind CSS
+
+Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT
+- bcryptjs
+
+## Installation
+
+Backend
+
+cd server
+npm install
+npm run dev
+
+Frontend
+
+cd client
+npm install
+npm run dev
